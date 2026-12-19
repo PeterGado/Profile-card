@@ -4,6 +4,14 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Peter Gado — Software Engineer</title>
+  <script>
+    try {
+      const savedTheme = localStorage.getItem('profile-card-theme');
+      if (savedTheme === 'light' || savedTheme === 'dark') {
+        document.documentElement.dataset.theme = savedTheme;
+      }
+    } catch {}
+  </script>
   <link rel="stylesheet" href="style.css">
   <script src="script.js" defer></script>
 </head>
@@ -11,7 +19,10 @@
   <main>
     <article>
       <header>
-        <span aria-hidden="true" decorative>PG</span>
+        <button class="theme-toggle" type="button" aria-label="Switch to dark mode" title="Switch to dark mode">
+          <span aria-hidden="true">☾</span>
+        </button>
+        <span aria-hidden="true" decorative>AO</span>
         <h1>Peter Gado</h1>
         <p>Software Engineer</p>
       </header>
